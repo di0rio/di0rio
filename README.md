@@ -17,6 +17,9 @@ Front-end developer at Loopscape, working on Loopvet, a system for veterinary cl
 
 ## merged in other repos
 
+- [echo#1](https://github.com/luannzin/echo/pull/1) · writing tools and pictures in notes, in an offline note taker
+- [deskline#1](https://github.com/luannzin/deskline/pull/1) · four remote desktop session bugs: view-only trust, reconnect state, screen switches, held keys
+- [kalli#1](https://github.com/kalli-cinema/kalli/pull/1) · broken and slow downloads, episode cleanup and a "continue" row that opens the title, in a TV movie wall
 - [better-intl#1](https://github.com/luannzin/better-intl/pull/1) · reading the server `t` after an `await` in async Server Components
 - [sightline#2](https://github.com/luannzin/sightline/pull/2) · keeping sound across source changes
 
