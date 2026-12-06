@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-  <img src="banner-dark.svg" alt="Cauã Diório, front-end developer. Ripples spreading from a yellow center across a disc of dots." width="100%">
+  <img src="banner-dark.svg" alt="Cauã Diório, front-end developer. Ripples, a spiral and a wave take turns across a disc of dots around a yellow center." width="100%">
 </picture>
 
 Front-end developer at Loopscape, working on Loopvet, a system for veterinary clinics. What I enjoy most is motion and design.
